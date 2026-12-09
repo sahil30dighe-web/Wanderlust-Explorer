@@ -1,0 +1,19 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+*.tfplan
+crash.log
+crash.*.log
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies
+node_modules/
+venv/
+.venv/
